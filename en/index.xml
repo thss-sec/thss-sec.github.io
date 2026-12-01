@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cybersecurity Situational Awareness Group, Tsinghua University</title>
+    <link>https://thss-sec.github.io/en/</link>
+    <description>Recent content on Cybersecurity Situational Awareness Group, Tsinghua University</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <atom:link href="https://thss-sec.github.io/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://thss-sec.github.io/en/posts/intro/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/intro/</guid>
+      <description>Group Advisor Jiaguang Sun is a member of the Chinese Academy of Engineering and an expert in software and its applications. He chairs the Ministry of Education&#39;s software engineering education steering committee, directs the National Engineering Research Center for Enterprise Informatization Support Software, and chairs the China Graphics Society. He is also a vice chair of Tsinghua University&#39;s Academic Committee and executive vice chair of the Supreme People&#39;s Court&#39;s expert advisory committee on informatization.</description>
+    </item>
+    <item>
+      <title>Completed NSFC Project Report by Hai Wan’s Group</title>
+      <link>https://thss-sec.github.io/en/posts/fund-gzr/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/fund-gzr/</guid>
+      <description>Public Summary of the Completed NSFC Project — Key Technologies for Agile Microprocessor Design This report summarizes “Key Technologies for Agile Microprocessor Design” (grant U19A2062), a project supported by the Joint Fund for Regional Innovation and Development of the National Natural Science Foundation of China. The project ran from January 2020 through December 2023.&#xA;1. Project scope The project investigated key scientific questions and practical methods for agile microprocessor design. It addressed front-end design modeling, automatic microprocessor generation, design verification, data collection and feature extraction at each front-end and back-end stage, machine-learning-based prediction and optimization for back-end design, and the integration of front-end and back-end design in a unified framework.</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>https://thss-sec.github.io/en/posts/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/contact/</guid>
+      <description>Cybersecurity Situational Awareness Group, Tsinghua University We are an open and inclusive research group with a collegial atmosphere. We invite ambitious, proactive, dependable early-career researchers with aspirations in academia to join us. We welcome applications from people who share these interests for internships, master’s and PhD programs, and postdoctoral positions.&#xA;Positions for September 2025 admission (updated July 21, 2024):&#xA;PhD positions: 0&#xA;Master positions: 5&#xA;Our group studies frontier problems in software security.</description>
+    </item>
+    <item>
+      <title>Engineering</title>
+      <link>https://thss-sec.github.io/en/posts/engineering/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/engineering/</guid>
+      <description>DART: An Integrated Platform for Cybersecurity Practice, Teaching, Learning, Assessment, and Research DART is a platform for developing cybersecurity courses and conducting research. It combines reconnaissance, offensive and defensive exercises, and attack tracing with teaching, learning, assessment, and research. Its structured instruction, hands-on learning, comprehensive assessment, and data-driven research tools address practical challenges in cybersecurity education. DART supports rapid scenario construction. Its built-in library covers more than 100 commonly encountered vulnerabilities cataloged as CVEs, and its catalog includes more than 300 cybersecurity practice targets designed for different industries and emergency situations.</description>
+    </item>
+    <item>
+      <title>Honors and Awards</title>
+      <link>https://thss-sec.github.io/en/posts/awards/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/awards/</guid>
+      <description>Research and Technological Innovation 2019, Jiangsu Provincial Science and Technology Progress Award, Second Prize&#xA;2019, CRRC Science and Technology Award, Third Prize&#xA;2019, KDD Cup, Automated Machine Learning Competition Track, Fourth place&#xA;2021, Tsinghua Software Award&#xA;2022, CRRC Science and Technology Award, First Prize&#xA;2022, Guangdong Provincial Science and Technology Progress Award, First Prize&#xA;2022, Pilot and Demonstration Projects for Cybersecurity Technology Applications, Ministry of Industry and Information Technology (MIIT), Project selected</description>
+    </item>
+    <item>
+      <title>Publications</title>
+      <link>https://thss-sec.github.io/en/posts/pubs/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/pubs/</guid>
+      <description>2027 Hao Xi, Hai Wan, Xibin Zhao. Workflow Integrity Assurance for Serverless Computing. SCIENTIA SINICA Informationis, 2027. CCF T1 Jiangwang Chen, Zixin Song, Junlin Liu, Shuaiyu Zhou, Haiyan Wu, Chenghao Zhang, Haihan Shi, Chenxi Zhou, Hanqing Li, Yuan Shen, Yang Liu, Guanjun Jiang, Hai Wan, Xibin Zhao. DecoEvo: Score-Decoupled Co-Evolution of Solver and Rubric-Generator Skills in Text Space. AAAI. 2027. CCF A Xuyang Liu, Yibin Han, Zhenwei Zhang, Kai Chang, Zhiwei Xu, Tian Qiu, Weixian Deng, Jiabao Gao, Xiaolin Peng, Hai Wan, Xibin Zhao.</description>
+    </item>
+    <item>
+      <title>Research</title>
+      <link>https://thss-sec.github.io/en/posts/research/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/research/</guid>
+      <description>Intelligent software self-healing and end-to-end security across computing environments</description>
+    </item>
+    <item>
+      <title>Research Projects</title>
+      <link>https://thss-sec.github.io/en/posts/funds/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thss-sec.github.io/en/posts/funds/</guid>
+      <description>Research Projects Key Technologies and Industrialization for a Proactive Security Protection Platform for the Industrial Internet, Science and Technology Program of the Xinjiang Uygur Autonomous Region&#xA;Efficient Cloud–Edge–Device Collaboration Mechanisms and Algorithms for Multiple Models Based on General-Purpose Large Models, Research and Development Program in Key Areas of Guangdong Province&#xA;Anomaly Management and Decision-Making Theory for Mass Customization Production, National Key Research and Development Program of China&#xA;General Models, Theory, and Application Methods for Industrial Software Components, Major Project under the NSFC–Guangdong Joint Fund</description>
+    </item>
+  </channel>
+</rss>

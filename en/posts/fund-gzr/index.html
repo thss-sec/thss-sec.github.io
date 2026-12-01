@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Completed NSFC Project Report by Hai Wan’s Group - Cybersecurity Situational Awareness Group, Tsinghua University</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/site.css?v=12">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container header__container--en">
+		<div class="header-language"><nav class="language-switcher" aria-label="Site language"><a href="/posts/fund-gzr/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/en/posts/fund-gzr/" lang="en" hreflang="en" aria-current="true">English</a></nav>
+</div>
+		<div class="logo logo--mixed">
+	<a class="logo__link" href="/en/" title="Tsinghua University Cybersecurity Situational Awareness Group" rel="home">
+		<div class="logo__item logo__imagebox">
+			<img class="logo__img" src="/img/logo.svg" alt="">
+		</div>
+		<div class="logo__item logo__text">
+			<div class="logo__title">Tsinghua University Cybersecurity Situational Awareness Group</div>
+			<div class="logo__tagline">Aim high and go far with steady steps</div>
+		</div>
+	</a>
+</div>
+
+		
+<nav class="menu">
+	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
+		<span class="menu__btn-title" tabindex="-1">Menu</span>
+	</button>
+	<ul class="menu__list">
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/intro/">
+				
+				<span class="menu__text">About</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/pubs/">
+				
+				<span class="menu__text">Publications</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/research/">
+				
+				<span class="menu__text">Research</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/engineering/">
+				
+				<span class="menu__text">Engineering</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/awards/">
+				
+				<span class="menu__text">Awards</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/funds/">
+				
+				<span class="menu__text">Projects</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/contact/">
+				
+				<span class="menu__text">Contact</span>
+				
+			</a>
+		</li>
+	</ul>
+</nav>
+
+	</div>
+</header>
+
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		
+		<div class="content post__content clearfix">
+			<h3 id="nsfc-project-report--key-technologies-for-agile-microprocessor-design">Public Summary of the Completed NSFC Project — Key Technologies for Agile Microprocessor Design</h3>
+<p>This report summarizes “Key Technologies for Agile Microprocessor Design” (grant U19A2062), a project supported by the Joint Fund for Regional Innovation and Development of the National Natural Science Foundation of China. The project ran from January 2020 through December 2023.</p>
+<h3 id="1-project-scope">1. Project scope</h3>
+<p>The project investigated key scientific questions and practical methods for agile microprocessor design. It addressed front-end design modeling, automatic microprocessor generation, design verification, data collection and feature extraction at each front-end and back-end stage, machine-learning-based prediction and optimization for back-end design, and the integration of front-end and back-end design in a unified framework. The project applied the resulting front-end and back-end electronic design automation (EDA) toolchain to actual microprocessor designs and developed an agile design methodology and its supporting tools.</p>
+<p>Figure 1 shows the project&rsquo;s two main deliverables, an agile design methodology and an EDA toolchain.</p>
+<p align="center"><img src="/img/fund-gzr/image01.png" width="350" alt="Overview of the agile microprocessor design methodology and EDA toolchain"></p>
+<p align="center">Figure 1. Project research scope</p>
+<p>The research covered four areas. First, it built on existing workflows to investigate the key technologies for agile microprocessor design. Second, it improved the expressive capabilities of register-transfer level (RTL) models, design verification, and design libraries. These improvements support greater design reuse, more flexible changes, rapid integration of features, exploration of candidate microprocessor designs, and faster feature-based verification. Together they accelerate front-end iteration. Third, the project introduced machine learning for prediction and optimization. The front-end and back-end stages collect and share data so that machine learning can improve prediction and optimization in the underlying design stages, reducing manual intervention and accelerating iteration. Fourth, integration of front-end and back-end data supports rapid reconfiguration and adaptation of EDA tools.</p>
+<h3 id="2-research-methods-and-results">2. Research methods and results</h3>
+<h4 id="21-front-end-design-modeling-and-optimization">2.1 Front-end design, modeling, and optimization</h4>
+<p>As Dennard scaling and Moore&rsquo;s law approach their limits in the post-Moore era, new microprocessor designs and architectures are becoming increasingly important. Domain-specific architectures (DSAs) and new development methods can help teams quickly build efficient chips for different applications [2]. Integrated circuit designers face changing requirements, pressure to respond quickly, and constraints on time to market. Design methodology is therefore increasingly important to microprocessor design productivity. Agile methods used in software development offer one possible approach for microprocessor design.</p>
+<p>Feature-oriented programming (FOP) is a software-design analogue for integrating and exploring several features at once. It builds on object-oriented programming by decomposing software into smaller units called features and composing them to meet user requirements. The part an object plays in implementing a feature is called a role. Features and objects are often orthogonal. An object can contribute to several features, and a feature often depends on cooperation among several roles. One object can therefore encode several distinct roles. A collection of features usually forms a final program, which can itself be treated as a feature. A feature may be an executable program in its own right or an increment that must be composed with other features to form a complete program.</p>
+<p>The project implemented the resulting methodology in PyRTL. It designed and implemented mechanisms for describing designs, modeling features, and integrating features in PyRTL, and developed equality-saturation optimization for composed designs and fuzz testing for design verification.</p>
+<h5 id="211-feature-oriented-modeling-with-pyrtl">2.1.1 Feature-oriented modeling with PyRTL</h5>
+<p>The project extended PyRTL in two ways. It extended Python&rsquo;s syntax and semantics to support FOP modeling and developed an algorithm for generating the composed design during modeling.</p>
+<p>Feature modules use the RTL modeling mechanisms already provided by PyRTL and are designed and described using object-oriented programming. Additional mechanisms help designers model and compose functions flexibly, making designs more reusable. At the syntactic level, the project defines <code>+</code> as the composition operator <code>·</code>. At the semantic level, it overloads the <code>__add__</code> method in <code>PyRTLBlock</code> to return the circuit&rsquo;s composed block. The feature composition <code>P=C·B·A</code> can therefore be written as <code>P=A+B+C</code>.</p>
+<p>The project also overloads the <code>__getattr__</code> method in <code>PyRTLBlock</code> so that designers can select a signal directly from a module by name. Finally, the <code>Block</code> class adds an <code>input_circuit</code> method to lower designs to blocks in the PyRTL intermediate representation (IR), enabling the composition algorithm to generate composed designs during modeling.</p>
+<h5 id="212-design-optimization-with-equality-saturation">2.1.2 Design optimization with equality saturation</h5>
+<p>FIRRTL is widely used and has become a de facto standard. The PyRTL IR can be converted automatically to equivalent FIRRTL. The project therefore used FIRRTL to optimize designs after feature composition.</p>
+<p>The project developed a FIRRTL optimization method based on equality saturation. It builds an initial equivalence graph, or e-graph, from the input FIRRTL file. An equality-saturation engine applies rewrite rules until the e-graph saturates. An extraction algorithm then selects an optimal subgraph according to a supplied cost model and writes the optimized result back to FIRRTL.</p>
+<p>The e-graph records equivalent design alternatives and their intermediate forms. During extraction, the optimizer evaluates these alternatives against the design objective and selects the combination that achieves the best objective value.</p>
+<h5 id="213-fuzz-testing-for-design-verification">2.1.3 Fuzz testing for design verification</h5>
+<p>The project addressed limitations of existing fuzz-testing methods by improving seed generation, mutation selection, and coverage measurement.</p>
+<ul>
+<li>
+<p>Coverage measurement. The project uses multiplexer control signals, especially those of 2-to-1 multiplexers, as coverage targets. Full Multiplexer Toggle Coverage (FMTC) records whether a control signal changes from 0 to 1 and back to 0, or from 1 to 0 and back to 1, during a single test. The project also defines assertion coverage to measure functional coverage.</p>
+</li>
+<li>
+<p>Seed generation. Seed inputs are based on the structure of the circuit under test. The project evaluates each multiplexer&rsquo;s cone of influence (COI), selects the multiplexer with the largest COI, and uses symbolic simulation and constraint solving to produce tests that cover it. These tests serve as the initial seeds.</p>
+</li>
+<li>
+<p>Mutation selection. The project implemented deterministic and nondeterministic mutation operators used by AFL, adapted for digital-circuit bit vectors. A Markov-chain strategy uses test feedback to prioritize operators and seeds likely to cover additional circuit behavior.</p>
+</li>
+</ul>
+<h5 id="214-front-end-results">2.1.4 Front-end results</h5>
+<p>To evaluate the results on representative microprocessors, the team applied its FOP-based agile modeling method to RISC-V and OpenRISC 1200. OpenRISC 1200 is a 32-bit RISC processor with a five-stage pipeline.</p>
+<p>The team compared the time required for three incremental design approaches: object-oriented programming (OOP), FOP, and directly modifying the code. As more instructions or instruction types are added, FOP improves design productivity substantially compared with the other two approaches.</p>
+<p align="center">Table 1. Design efficiency for object-oriented programming, feature-oriented programming, and direct code changes</p>
+<p align="center"><img src="/img/fund-gzr/image02.png" width="700" alt="Design efficiency for object-oriented programming, feature-oriented programming, and direct code changes"></p>
+<p>Table 2 presents the evaluation of the optimization algorithm. The project first used PyRTL&rsquo;s conversion interface to produce a FIRRTL file from the intermediate representation of the combined feature modules. It generated Verilog from that file and used Yosys to synthesize the design. The resulting logic cell counts appear in the third column. It then applied the framework&rsquo;s equality-saturation optimizer to the same FIRRTL file, generated Verilog, and synthesized it with Yosys again. The fourth column lists the new cell counts. The last column reports the cell savings compared with FIRRTL&rsquo;s native optimization.</p>
+<p align="center">Table 2. Design optimization results</p>
+<p align="center"><img src="/img/fund-gzr/image03.png" width="600" alt="Logic cell counts and savings from equality-saturation optimization"></p>
+<p>The results show that equality saturation can reduce the hardware cost of feature-oriented designs. Some designs used up to 9.764% fewer logic cells.</p>
+<p>The project evaluated its Markov-chain-based hardware fuzzer using Multiplexer Toggle Coverage (MTC), introduced in RFUZZ, and Full Multiplexer Toggle Coverage (FMTC), introduced in MPFUZZ. Both metrics are widely used to measure coverage in hardware-description-language fuzz testing. MTC requires a multiplexer control signal to move from 0 to 1 or from 1 to 0. FMTC requires the signal to complete a round trip from 0 to 1 to 0 or from 1 to 0 to 1 within the same test.</p>
+<p align="center"><img src="/img/fund-gzr/image04.png" width="400" alt="OpenRISC 1200 fuzzing coverage results"></p>
+<p align="center">Figure 2. OpenRISC 1200 test results</p>
+<p>Figures 2 and 3 compare the Markov-chain approach with RFUZZ on the OpenRISC and RocketChip processor designs under both coverage criteria. For MTC, the curves use star markers, with red for the project&rsquo;s tool and blue for RFUZZ. For FMTC, they use circular markers, with green for the project&rsquo;s tool and purple for RFUZZ.</p>
+<p>At the same number of mutations, the Markov-chain approach achieved higher coverage than RFUZZ under both metrics. Across all test cases, both tools achieved lower FMTC than MTC because FMTC requires one additional signal transition in the same test.</p>
+<p align="center"><img src="/img/fund-gzr/image05.png" width="400" alt="RocketCore fuzzing coverage results"></p>
+<p align="center">Figure 3. RocketCore test results</p>
+<h4 id="22-machine-learning-for-back-end-design-and-optimization">2.2 Machine learning for back-end design and optimization</h4>
+<p>One goal of agile design is to automate the design process with minimal human intervention. Accurate predictions at each design stage help guide optimization and avoid redesign cycles. The RTL-to-GDSII flow can use machine learning to enable this kind of automation. Timing is a key chip performance metric and static timing analysis is required throughout the flow. Fast, accurate, and reliable timing estimates bring information available at signoff into earlier stages to guide timing optimization and convergence, reducing the number and duration of design iterations.</p>
+<p>To improve agreement between early estimates and signoff timing analysis, the project developed machine-learning-based timing prediction for back-end design and explored using those predictions to guide placement. Providing timely feedback to architects also requires tracking the characteristics of high-level hardware objects through the RTL-to-GDSII stages. These data can then inform evaluation of the architectural design.</p>
+<h4 id="221-back-end-design-data">2.2.1 Back-end design data</h4>
+<p>The RISC-V CVA6 processor illustrates the design flow. It covers synthesis, placement, clock tree synthesis, routing, timing and power analysis, and validation on industrial design prototypes. These stages provide a comprehensive dataset for design automation. Resistance, capacitance, and timing measurements for logic gates and interconnects vary across process libraries and process, voltage, and temperature (PVT) corners. Careful feature selection alongside more diverse samples helps produce timing models that are both practical and generalizable.</p>
+<p align="center"><img src="/img/fund-gzr/image06.png" width="425" alt="Workflow for collecting circuit design data"></p>
+<p align="center">Figure 4. Circuit data collection workflow</p>
+<h4 id="222-early-critical-path-prediction">2.2.2 Early critical-path prediction</h4>
+<p>The project introduced machine learning to reduce overly pessimistic early timing estimates, improve accuracy, reduce design iterations, and obtain better power, performance, and area (PPA). For a given process library, the model trains on circuit netlists and placement results, using the corresponding signoff delays as ground truth. It can then predict delays in other circuits using the same process. Traversing the circuit graph in topological order gives the timing slack of each node. Negative slack at a flip-flop or primary output identifies a critical path. The objective is to distinguish critical and noncritical paths during synthesis and early physical design with better agreement with signoff. A model trained on existing designs can be used at placement time on new designs using the same process.</p>
+<p>Accurate timing estimates before routing are needed to guide placement optimization. Extracting the right features is central to training the delay model. Delay calculation depends on resistance–capacitance (RC) networks, which can be extracted accurately only after routing. To obtain timing-related features during placement, the project extracted node distances from the placement and performed fast preliminary routing to estimate the circuit&rsquo;s RC network. The estimated network is used only to extract features, while the signoff RC network is extracted after actual routing. The team then used the timing features to train its circuit delay model.</p>
+<p>During inference, the model uses extracted circuit features to predict delays. The tool traverses the circuit in topological order to compute each node&rsquo;s arrival time. It then reports slack at flip-flops and primary outputs to distinguish critical from noncritical paths. The trained model also supports predictions for different circuits using the same process.</p>
+<p>The project evaluated graph attention networks (GATs), convolutional neural networks (CNNs), and decision trees. Decision trees were more accurate for pin-to-pin interconnect timing because they are well suited to tabular data. To incorporate the model into placement optimization, the project explored differentiable tree-based models and selected a gradient boosting machine (GBM). Conventional GBMs are not differentiable, which limits their usefulness in timing-driven placement. The project used Soft GBM to combine differentiable base learners into a differentiable model. Each base learner is a multilayer perceptron (MLP), a feedforward neural network with an input layer, at least one hidden layer, and an output layer. Weights, biases, and activation functions define its composition of linear and nonlinear transformations. The transformations used here are differentiable, so the combined function is differentiable as well.</p>
+<h5 id="223-timing-driven-placement">2.2.3 Timing-driven placement</h5>
+<p>Conventional placement typically minimizes total wire length subject to cell density constraints. Cell placement affects net delay, so timing must also be considered to ensure the circuit meets its performance requirements. Critical paths are identified using timing slack, defined as required arrival time (RAT) minus actual arrival time (AT). Negative slack means that the path violates its arrival-time requirement.</p>
+<p>Figure 5 illustrates the back-end placement flow with timing prediction. Giving critical nets higher weights encourages the placer to shorten them and reduce their delay. A fast, accurate timing analysis engine is therefore important for computing slack and identifying critical paths. After using the differentiable GBM to estimate net delays, the optimizer uses derivatives of the trained model with respect to wire length to weight individual driver-to-sink connections. It adds pseudo-nets to increase the weights of connections along critical paths. The model indicates that longer connections with weak drivers and high loads are more sensitive to changes in wire length and should be given larger weights during optimization.</p>
+<p align="center"><img src="/img/fund-gzr/image07.png" width="425" alt="Physical placement workflow integrating timing prediction"></p>
+<p align="center">Figure 5. Placement workflow with timing prediction</p>
+<h5 id="224-back-end-results">2.2.4 Back-end results</h5>
+<p>The project compared its differentiable GBM with the traditional Elmore delay model. Table 3 lists the benchmark circuits, including ITC’99 and RISC-V designs. The GBM estimates correlated more strongly with signoff results and reduced mean and maximum errors, mitigating the pessimism of Elmore delay estimates. As shown in Table 4, the model was trained on 50% of the CV32E40P and CVA6 datasets. Correlation exceeded 0.9 on the test set for both circuits. Prediction accuracy was slightly lower for ITC’99, whose circuit specifications differ.</p>
+<p align="center">Table 3. Experimental circuit benchmarks</p>
+<p align="center"><img src="/img/fund-gzr/image08.png" width="600" alt="Circuit benchmarks used in the timing experiments"></p>
+<p align="center">Table 4. Comparison of differentiable interconnect timing models</p>
+<p align="center"><img src="/img/fund-gzr/image09.png" width="600" alt="Comparison of interconnect timing prediction results"></p>
+<p>For placement optimization, the project used the differentiable GBM to estimate delay, added pseudo-nets for critical interconnects, and adjusted net weights using the predicted timing. The method was integrated into the open-source DREAMPlace tool and compared with the original tool and the net-weighted timing-driven method in DREAMPlace 4.0.</p>
+<p>The ITC’99 circuits are small, with wires too short for wire-length reduction to be a practical timing optimization. The project therefore focused on the larger CV32E40P and CVA6 circuits. As shown in Table 5, the method reduced total negative slack (TNS) by 57.2% and worst negative slack (WNS) by 24.2% on average. Compared with DREAMPlace 4.0, which uses Elmore delay for timing assessment and net weighting, the method also reduced half-perimeter wire length (HPWL) while improving timing. The more accurate model helped avoid unnecessary placement changes driven by pessimistic timing estimates.</p>
+<p align="center">Table 5. Back-end placement results with timing prediction</p>
+<p align="center"><img src="/img/fund-gzr/image10.png" width="600" alt="Back-end placement results after integrating timing prediction"></p>
+<h3 id="3-research-outcomes">3. Research outcomes</h3>
+<p>Over four years, the project developed feature-oriented design modeling, machine-learning-assisted back-end design, and a set of prototype EDA tools for both methods. It also assembled a prototype suite for agile front-end design modeling. Applications to OpenRISC and RISC-V demonstrated the effectiveness of the design methods and tools.</p>
+<p>The project produced 30 papers in leading academic journals and conferences and eight invention patent applications, four of which were granted. It trained three PhD students and 12 master&rsquo;s students. Team members participated more than 60 times across ten domestic and international academic exchange events related to the project.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2026 Cybersecurity Situational Awareness Group, Tsinghua University
+			
+		</div>
+	</div>
+</footer>
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

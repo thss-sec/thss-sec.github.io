@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Research - Cybersecurity Situational Awareness Group, Tsinghua University</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/site.css?v=12">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container header__container--en">
+		<div class="header-language"><nav class="language-switcher" aria-label="Site language"><a href="/posts/research/" lang="zh-CN" hreflang="zh-CN">中文</a><a href="/en/posts/research/" lang="en" hreflang="en" aria-current="true">English</a></nav>
+</div>
+		<div class="logo logo--mixed">
+	<a class="logo__link" href="/en/" title="Tsinghua University Cybersecurity Situational Awareness Group" rel="home">
+		<div class="logo__item logo__imagebox">
+			<img class="logo__img" src="/img/logo.svg" alt="">
+		</div>
+		<div class="logo__item logo__text">
+			<div class="logo__title">Tsinghua University Cybersecurity Situational Awareness Group</div>
+			<div class="logo__tagline">Aim high and go far with steady steps</div>
+		</div>
+	</a>
+</div>
+
+		
+<nav class="menu">
+	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
+		<span class="menu__btn-title" tabindex="-1">Menu</span>
+	</button>
+	<ul class="menu__list">
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/intro/">
+				
+				<span class="menu__text">About</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/pubs/">
+				
+				<span class="menu__text">Publications</span>
+				
+			</a>
+		</li>
+		<li class="menu__item menu__item--active">
+			<a class="menu__link" href="/en/posts/research/">
+				
+				<span class="menu__text">Research</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/engineering/">
+				
+				<span class="menu__text">Engineering</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/awards/">
+				
+				<span class="menu__text">Awards</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/funds/">
+				
+				<span class="menu__text">Projects</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="/en/posts/contact/">
+				
+				<span class="menu__text">Contact</span>
+				
+			</a>
+		</li>
+	</ul>
+</nav>
+
+	</div>
+</header>
+
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		
+		<div class="content post__content clearfix">
+			<div class="research-intro-wrapper">
+<div class="vision-box">
+<h2>Research Vision: Intelligent Software Self-Healing and End-to-End Security Across Environments</h2>
+<p>As cyber threats become more complex, passive defense alone struggles to address advanced persistent threats (APTs) and previously unknown exploits. Our group works to connect security capabilities that are often deployed separately. With <strong>intelligent software self-healing</strong> as its research goal, it studies an end-to-end security lifecycle covering <strong>data preparation before incidents, anomaly detection during incidents, post-incident tracing and root-cause localization, and real-time containment and recovery</strong>.</p>
+</div>
+<h3 class="section-title">Research Areas: The Security Lifecycle</h3>
+<p style="margin-bottom: 20px; color: #475569;">Our work follows the software lifecycle and the sequence of events during an attack. It comprises four closely connected research areas.</p>
+<div class="grid-cards">
+<div class="card">
+<h4>🛠 Deployment and Data Foundations (Before an Incident)</h4>
+<p>High-quality data is the foundation of intelligent security. We study the fusion of heterogeneous logs from multiple sources, automated fine-grained labeling, and provenance graph compression for large-scale forensics. These techniques provide reliable data with less noise and a higher concentration of relevant information for complex security analysis.</p>
+</div>
+<div class="card">
+<h4>🛡 Intelligent Runtime Detection (During an Incident)</h4>
+<p>We develop anomaly detection frameworks using behavior-flow models, graph neural networks (GNNs), and large language models (LLMs) to handle complex higher-order relationships and unknown threats. We make these models lighter and more robust to support real-time intrusion and attack detection with few false alarms and a goal of zero missed detections.</p>
+</div>
+<div class="card">
+<h4>🔍 Attack Tracing and Forensics (After an Incident)</h4>
+<p>After a security incident, shadow-path-guided investigation and behavior graph abstraction help overcome dependency explosion and bridge the semantic gap between low-level events and application behavior. These techniques help reconstruct the incident accurately and track complex multistage attacks in real time.</p>
+</div>
+<div class="card">
+<h4>🩹 Root-Cause Localization and Self-Healing Containment (Closing the Loop)</h4>
+<p>We study the final step between discovering an attack and repairing the vulnerability. We link malicious behavior to specific locations in source code or binary functions and develop automated runtime containment so software can recover while legitimate services remain available.</p>
+</div>
+</div>
+<h3 class="section-title">Applications Across Environments: From Low-Level Systems to Advanced AI</h3>
+<p style="margin-bottom: 20px; color: #475569;">Modern software architectures are increasingly diverse. We develop the theoretical foundations of software self-healing and evaluate the methods across industrial scenarios and heterogeneous systems.</p>
+<ul class="scenario-list">
+<li>
+<span class="scenario-tag">🌐 Web Apps and Services</span>
+<p class="scenario-desc">Request-level attack tracing and training-free anomaly detection under high concurrency, and automated runtime containment of web vulnerabilities through measures such as request-level blocking.</p>
+</li>
+<li>
+<span class="scenario-tag">☁ Cloud-Native &amp; Microservices</span>
+<p class="scenario-desc">Serverless provenance analysis and goroutine-level defense against algorithmic complexity denial of service in Go microservices.</p>
+</li>
+<li>
+<span class="scenario-tag">💻 Systems and Endpoints</span>
+<p class="scenario-desc">Vulnerability localization in C/C++ binaries, robust endpoint threat detection, and fusion of Linux system-call and application logs.</p>
+</li>
+<li>
+<span class="scenario-tag">🧠 Large Models and AI Security</span>
+<p class="scenario-desc">Defense against resource abuse in large reasoning models (LRMs), security strategies for reinforcement learning with large language models, and text watermarking for provenance.</p>
+</li>
+<li>
+<span class="scenario-tag">⚙ Industrial and General Code</span>
+<p class="scenario-desc">Graph anomaly detection in complex network interactions, functional code clone detection, and software vulnerability analysis.</p>
+</li>
+</ul>
+<div class="pub-summary">
+In recent years, the group has made advances across these areas and published its results widely in leading cybersecurity, software engineering, and artificial intelligence venues, including <strong>IEEE S&amp;P, USENIX Security, ICSE, FSE, AAAI, The Web Conference, ICLR, NeurIPS, ECML PKDD, IEEE TIFS, IEEE TDSC, IEEE TSC, IEEE TPAMI, and IEEE TNNLS</strong>.
+</div>
+<div style="max-width: 900px; margin: 40px auto; text-align: center;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="100%" height="100%" style="background-color: #FFFFFF; font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.5" fill="rgba(15, 23, 42, 0.04)" />
+</pattern>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+<feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.08" />
+</filter>
+<filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="120%">
+<feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06" />
+</filter>
+<linearGradient id="grad-1" x1="0%" y1="100%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#3B82F6" />
+<stop offset="100%" stop-color="#8B5CF6" />
+</linearGradient>
+<linearGradient id="grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#8B5CF6" />
+<stop offset="100%" stop-color="#EC4899" />
+</linearGradient>
+<linearGradient id="grad-3" x1="100%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#EC4899" />
+<stop offset="100%" stop-color="#10B981" />
+</linearGradient>
+<linearGradient id="grad-4" x1="100%" y1="100%" x2="0%" y2="0%">
+<stop offset="0%" stop-color="#10B981" />
+<stop offset="100%" stop-color="#3B82F6" />
+</linearGradient>
+<linearGradient id="core-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#0EA5E9" />
+<stop offset="100%" stop-color="#2563EB" />
+</linearGradient>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF" />
+<rect width="100%" height="100%" fill="url(#grid)" />
+<g stroke="rgba(148, 163, 184, 0.4)" stroke-width="2" stroke-dasharray="6,6">
+<line x1="500" y1="320" x2="180" y2="320" />
+<line x1="500" y1="320" x2="500" y2="120" />
+<line x1="500" y1="320" x2="820" y2="320" />
+<line x1="500" y1="320" x2="500" y2="520" />
+</g>
+<g stroke="rgba(148, 163, 184, 0.3)" stroke-width="2" stroke-dasharray="4,4">
+<line x1="180" y1="320" x2="180" y2="680" />
+<line x1="500" y1="520" x2="500" y2="680" />
+<line x1="820" y1="320" x2="820" y2="680" />
+</g>
+<path d="M 180,320 A 320 200 0 0 1 500,120" fill="none" stroke="url(#grad-1)" stroke-width="8" filter="url(#shadow-sm)" />
+<path d="M 500,120 A 320 200 0 0 1 820,320" fill="none" stroke="url(#grad-2)" stroke-width="8" filter="url(#shadow-sm)" />
+<path d="M 820,320 A 320 200 0 0 1 500,520" fill="none" stroke="url(#grad-3)" stroke-width="8" filter="url(#shadow-sm)" />
+<path d="M 500,520 A 320 200 0 0 1 180,320" fill="none" stroke="url(#grad-4)" stroke-width="8" filter="url(#shadow-sm)" />
+<g>
+<g transform="translate(273, 178) rotate(35)"><polygon points="-10,-10 15,0 -10,10 -2,0" fill="#6D28D9" filter="url(#shadow-sm)"/></g>
+<g transform="translate(727, 178) rotate(145)"><polygon points="-10,-10 15,0 -10,10 -2,0" fill="#DB2777" filter="url(#shadow-sm)"/></g>
+<g transform="translate(727, 462) rotate(215)"><polygon points="-10,-10 15,0 -10,10 -2,0" fill="#059669" filter="url(#shadow-sm)"/></g>
+<g transform="translate(273, 462) rotate(325)"><polygon points="-10,-10 15,0 -10,10 -2,0" fill="#2563EB" filter="url(#shadow-sm)"/></g>
+</g>
+<g transform="translate(180, 320)">
+<circle cx="0" cy="0" r="45" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4" filter="url(#shadow)" />
+<circle cx="0" cy="0" r="35" fill="#EFF6FF" />
+<path d="M-15,-8 C-15,-12 15,-12 15,-8 L15,8 C15,12 -15,12 -15,8 Z M-15,-2 C-15,2 15,2 15,-2 M-15,3 C-15,7 15,7 15,3" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="63" text-anchor="middle" fill="#1E293B" font-size="18" font-weight="bold"><tspan x="0">Before an Incident:</tspan><tspan x="0" dy="20">Deployment and Data Foundations</tspan></text>
+<text x="0" y="105" text-anchor="middle" fill="#64748B" font-size="14"><tspan x="0">Multisource fusion • Fine-grained labeling</tspan><tspan x="0" dy="17">Graph compression</tspan></text>
+</g>
+<g transform="translate(500, 120)">
+<circle cx="0" cy="0" r="45" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="4" filter="url(#shadow)" />
+<circle cx="0" cy="0" r="35" fill="#F5F3FF" />
+<path d="M0,-16 L-14,-10 L-14,2 C-14,12 0,18 0,18 C0,18 14,12 14,2 L14,-10 Z" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M-6,0 L-2,4 L8,-6" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="-75" text-anchor="middle" fill="#1E293B" font-size="18" font-weight="bold">During: Intelligent Runtime Detection</text>
+<text x="0" y="-55" text-anchor="middle" fill="#64748B" font-size="14">Behavior-flow modeling • GNN anomaly detection • Model compression</text>
+</g>
+<g transform="translate(820, 320)">
+<circle cx="0" cy="0" r="45" fill="#FFFFFF" stroke="#EC4899" stroke-width="4" filter="url(#shadow)" />
+<circle cx="0" cy="0" r="35" fill="#FDF2F8" />
+<circle cx="-4" cy="-4" r="8" fill="none" stroke="#DB2777" stroke-width="2.5"/>
+<line x1="2" y1="2" x2="12" y2="12" stroke="#DB2777" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="12" cy="12" r="2" fill="#DB2777"/>
+<text x="0" y="75" text-anchor="middle" fill="#1E293B" font-size="18" font-weight="bold">After: Attack Tracing and Forensics</text>
+<text x="0" y="98" text-anchor="middle" fill="#64748B" font-size="14"><tspan x="0">Shadow paths • Behavior graph abstraction</tspan><tspan x="0" dy="17">Dynamic tracking</tspan></text>
+</g>
+<g transform="translate(500, 520)">
+<circle cx="0" cy="0" r="45" fill="#FFFFFF" stroke="#10B981" stroke-width="4" filter="url(#shadow)" />
+<circle cx="0" cy="0" r="35" fill="#ECFDF5" />
+<path d="M-10,10 L-2,2 M2,-2 C4,-4 8,-4 10,-2 C12,0 12,4 10,6 L8,8 L4,4 L2,6 L4,8 L2,10 C0,12 -4,12 -6,10 C-8,8 -8,4 -6,2 L-2,6 Z" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="75" text-anchor="middle" fill="#1E293B" font-size="18" font-weight="bold">Closing the Loop: Root-Cause Localization and Self-Healing Containment</text>
+<text x="0" y="98" text-anchor="middle" fill="#64748B" font-size="14">Runtime containment • Goroutine-level isolation • Vulnerability localization</text>
+</g>
+<g transform="translate(500, 320)">
+<polygon points="0,-75 65,-37.5 65,37.5 0,75 -65,37.5 -65,-37.5" fill="#FFFFFF" stroke="url(#core-grad)" stroke-width="4" filter="url(#shadow)" />
+<polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="#EFF6FF" />
+<text x="0" y="-18" text-anchor="middle" fill="#1E293B" font-size="15" font-weight="bold"><tspan x="0">Intelligent</tspan><tspan x="0" dy="18">Software</tspan></text>
+<text x="0" y="22" text-anchor="middle" fill="#2563EB" font-size="15" font-weight="bold">Self-Healing</text>
+</g>
+<g transform="translate(0, 680)">
+<rect x="50" y="0" width="900" height="90" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2" />
+<text x="500" y="-20" text-anchor="middle" fill="#64748B" font-size="16" font-weight="bold" letter-spacing="1">Security Protection Across Environments</text>
+<g transform="translate(70, 15)">
+<rect width="160" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow-sm)" />
+<circle cx="30" cy="30" r="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+<ellipse cx="30" cy="30" rx="6" ry="14" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
+<line x1="16" y1="30" x2="44" y2="30" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="50" y="27" fill="#1E293B" font-size="11.5" font-weight="bold"><tspan x="50">Web Apps</tspan><tspan x="50" dy="15">and Services</tspan></text>
+</g>
+<g transform="translate(245, 15)">
+<rect width="160" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow-sm)" />
+<path d="M35,35 A8,8 0 0,1 25,35 A6,6 0 0,1 25,23 A9,9 0 0,1 41,23 A7,7 0 0,1 35,35 Z" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linejoin="round"/>
+<text x="50" y="27" fill="#1E293B" font-size="11.5" font-weight="bold"><tspan x="50">Cloud-Native</tspan><tspan x="50" dy="15">and Microservices</tspan></text>
+</g>
+<g transform="translate(420, 15)">
+<rect width="160" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow-sm)" />
+<rect x="18" y="20" width="24" height="20" rx="2" fill="none" stroke="#EC4899" stroke-width="2"/>
+<polyline points="22,25 26,29 22,33" fill="none" stroke="#EC4899" stroke-width="2" stroke-linecap="round"/>
+<line x1="28" y1="33" x2="34" y2="33" stroke="#EC4899" stroke-width="2" stroke-linecap="round"/>
+<text x="50" y="27" fill="#1E293B" font-size="11.5" font-weight="bold"><tspan x="50">Low-Level Systems</tspan><tspan x="50" dy="15">and Endpoints</tspan></text>
+</g>
+<g transform="translate(595, 15)">
+<rect width="160" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow-sm)" />
+<path d="M30,18 C22,18 18,24 18,30 C18,36 22,42 30,42 C38,42 42,36 42,30 C42,24 38,18 30,18 Z M24,30 A6,6 0 0,1 36,30" fill="none" stroke="#10B981" stroke-width="2"/>
+<circle cx="30" cy="30" r="2" fill="#10B981"/>
+<text x="50" y="27" fill="#1E293B" font-size="11.5" font-weight="bold"><tspan x="50">Large Models</tspan><tspan x="50" dy="15">and AI Security</tspan></text>
+</g>
+<g transform="translate(770, 15)">
+<rect width="160" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow-sm)" />
+<polyline points="24,22 18,30 24,38" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="36,22 42,30 36,38" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="32" y1="20" x2="28" y2="40" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"/>
+<text x="50" y="27" fill="#1E293B" font-size="11.5" font-weight="bold"><tspan x="50">Industrial and</tspan><tspan x="50" dy="15">General Code</tspan></text>
+</g>
+</g>
+</svg>
+</div>
+</div>
+<hr style="margin: 40px 0; border: 0; border-top: 1px solid #e2e8f0;">
+<h2 id="server-side-attack-investigation-for-web-applications">Server-Side Attack Investigation for Web Applications</h2>
+<div style="text-align: justify;">
+Web applications typically use a browser–server architecture. Users load pages in a browser and interact with the interface to send network requests and access the application's functions. This model also makes web applications a potential entry point into an organization's internal network. Once an intrusion detection system (IDS) generates an alert, security teams need to determine the exact entry point, including which feature the attacker used and which button or other interface element they interacted with. Identifying that point helps the team repair the precise vulnerability. Existing provenance techniques often cannot identify the UI element involved. They lack evidence linking the attack to individual interface elements, client-side logs are difficult to collect, and server-side applications may handle many requests concurrently.
+</div>
+<br/>
+<center><img src="/img/research/pyh1.png" alt="Server-Side Attack Investigation for Web Applications" style="width: 60%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group developed a method for attack detection and tracing based on behavior-flow modeling. It models normal UI behavior flows and matches them with underlying system provenance graphs, allowing investigators to trace a security event back to its entry point. A behavior-flow model built on the Aho–Corasick automaton matches UI elements with network requests when deployed solely on the web server. It does not require logs from users' computers. The group also developed audit-log partitioning to correlate system calls with web requests under high concurrency. The design supports multiprocess, multithreaded, and coroutine-based web frameworks, covering most current deployment scenarios. Related results appeared at leading security conferences including IEEE S&amp;P.
+</div>
+<br/>
+<h2 id="multisource-attack-data-fusion-and-feature-space-optimization">Multisource Attack Data Fusion and Feature-Space Optimization</h2>
+<div style="text-align: justify;">
+As attack techniques proliferate, malicious events become increasingly difficult to correlate. A single incident can involve many steps and stages, each of which can cause anomalies on different devices and systems. No single source records the full sequence. An anomaly detector therefore needs data at multiple levels of granularity and with broad coverage. It must also adapt and optimize the structural characteristics of the data to give detection models a reliable feature space.
+</div>
+<br/>
+<center><img src="/img/research/wn1.png" alt="Multisource Attack Data Fusion and Feature-Space Optimization" style="width: 90%;"></center>
+<br/>
+<div style="text-align: justify;">
+Attack data changes over time, and malicious activity is often infrequent and difficult to see. Observations collected from a single device or data source provide an incomplete record. The group developed a unified representation and a mechanism for managing and fusing heterogeneous data sources. It processes large volumes of redundant data in which useful observations are sparse, providing the data foundation needed to detect malicious activity accurately. The resulting work includes an attack-detection model based on multisource information fusion in IEEE Transactions on Neural Networks and Learning Systems (TNNLS), and a feature-space optimization model based on iterative metric learning at IJCAI.
+</div>
+<br/>
+<h2 id="higher-order-anomaly-detection-where-missed-attacks-carry-high-risk">Higher-Order Anomaly Detection Where Missed Attacks Carry High Risk</h2>
+<div style="text-align: justify;">
+In many detection settings, malicious samples are sparse, making higher-order associations among anomalies difficult to discover. Data distributions also shift during operation, while anomalous observations remain rare. Detection models therefore need to identify complex relationships across heterogeneous sources, process and analyze new data dynamically, and adapt their decision boundaries and detection weights. A missed detection can have serious consequences, especially for targeted attacks on critical infrastructure, so improving detection reliability and reducing false negatives are particularly important.
+</div>
+<br/>
+<center><img src="/img/research/wn2.png" alt="Higher-Order Anomaly Detection for High-Cost Misses" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group studied higher-order relationships in sparse anomalous data and developed detection methods that adapt over time while reducing false alarms and missed detections. These methods identify advanced intrusions from multiple perspectives and help limit the consequences of missed alerts. The results include a false-negative-cost-sensitive hypergraph anomaly detector published in Information Sciences, a hypergraph learning model driven by dynamic cost optimization in IEEE Transactions on Cybernetics, and an attack analysis model based on cost-interval optimization presented at AAAI.
+</div>
+<br/>
+<h2 id="real-time-tracking-of-complex-multistage-attacks">Real-Time Tracking of Complex Multistage Attacks</h2>
+<div style="text-align: justify;">
+As information technology evolves, attacks are becoming more complex and harder to observe. An incident may consist of intermittent activity or involve techniques that the defender has not encountered before. This presents new challenges for security monitoring. Detection systems need to collect a broad view of attack data and analyze it in depth so that slow, infrequent activity does not distort the model. Doing so helps identify weak points in a system and improve proactive defense.
+</div>
+<br/>
+<center><img src="/img/research/wn3.png" alt="Real-Time Tracking of Complex Multistage Attacks" style="width: 90%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group studied how to track and detect malicious activity as it evolves, including intermittent, concealed activity and cases involving previously unknown techniques. It developed an adaptive detector based on dynamic weight optimization. The model continuously updates the relationships it identifies between stages of an attack, overcoming limitations of existing detectors in recognizing potential malicious behavior. This improves real-time detection accuracy and supports proactive defense. Related publications include an adaptive anomaly detection model based on weight adjustment in IEEE Transactions on Industrial Electronics (TIE).
+</div>
+<br/>
+<h2 id="spectral-and-few-shot-learning-for-graph-anomaly-detection">Spectral and Few-Shot Learning for Graph Anomaly Detection</h2>
+<div style="text-align: justify;">
+Graph anomaly detection identifies instances that depart substantially from the majority of graph data. Applications include network intrusion detection, financial fraud, and malicious review detection. Graph neural networks (GNNs) have become widely used in fraud detection because they can aggregate information from neighbors to represent the likelihood that a node is anomalous. Fraud graphs are inherently heterogeneous, however, and GNNs based on a homogeneity assumption often perform poorly. Heterogeneity and class imbalance also make it difficult for existing models to make full use of valuable node labels.
+</div>
+<br/>
+<center><img src="/img/research/wn4.png" alt="Spectral and Few-Shot Learning for Graph Anomaly Detection" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group explored multiband graph wavelet transforms for node-level anomaly detection, including their ability to handle heterogeneity and propagate information over long distances. It partitioned the spectrum into mixed bands based on the relationship between spectral energy and heterogeneity. Because labeled data is scarce in practice, the group also proposed few-shot graph anomaly detection with message augmentation and contrastive learning. Self-supervised contrastive learning within and across views captures both intrinsic and transferable structural representations. Results include a graph fraud detector using spectral and environment augmentation at AAAI and a mixed-view graph-level anomaly detector at ECML PKDD.
+</div>
+<br/>
+<h2 id="improving-the-adversarial-robustness-of-log-fusion-attack-detection">Improving the Adversarial Robustness of Log-Fusion Attack Detection</h2>
+<div style="text-align: justify;">
+Investigators fuse logs from different layers to narrow the semantic gap between system events and application activity and to limit dependency explosion. The combined semantics expose fine-grained causal relationships between system entities and help reconstruct actual execution. Because investigators infer complex system state from system-call audit records and application messages, the reliability of the reconstructed history depends on the integrity of both sources. The group was the first to describe this integrity threat, which it calls log refusion attacks. Its evaluation showed that an application compromise could extend to the evidence used for investigation. Compromised records could undermine existing defenses, break causal links in the provenance graph, and falsely implicate legitimate users.
+</div>
+<br/>
+<center><img src="/img/research/cch1.png" alt="Robust Attack Investigation with Fused Logs" style="width: 75%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed ProvGuard (Provenance Guardian), an investigation design that models program-call control flow and application-message data flow. It cross-checks audit and application histories to verify their consistency with valid execution. When provenance has been corrupted, it flags discrepancies and corrects the reconstructed execution path, allowing investigators to identify the actual root cause and consequences. A Linux prototype was evaluated across 14 real application scenarios and programs covering several execution models. It reconstructed the correct attack histories with average overhead only 3.62% above traditional auditing, and in the worst case reintroduced only 0.78% of incorrect dependencies. The work was published in SCIENTIA SINICA Informationis.
+</div>
+<br/>
+<h2 id="detecting-security-weaknesses-in-cloned-source-code">Detecting Security Weaknesses in Cloned Source Code</h2>
+<div style="text-align: justify;">
+Detecting functionally equivalent code clones is important for software development and maintenance. Widespread cloning can make a system harder to maintain and more vulnerable. Traditional detectors compare source code directly. Deep-learning methods encode source structure and semantics into vectors and identify clones by comparing those representations. The two approaches offer complementary strengths that existing learning methods have not fully combined. Learning-based source analysis also faces three challenges. It needs high-quality representations that support downstream tasks, lightweight models efficient enough for industrial use, and sufficient scalability and generalization to handle programs written in different languages and of different lengths.
+</div>
+<br/>
+<center><img src="/img/research/xzw1.png" alt="Functional code clone detection for finding weaknesses" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed a neural source-code representation model based on abstract syntax trees (ASTs) and a dynamic batching method that processes multiple trees in parallel. This improved computational efficiency by more than a factor of ten relative to earlier methods. The group also developed a functional clone detector based on deep subtree interactions. It converts source code into ASTs, divides the trees into subtrees, and compares subtree representations to identify equivalent functionality. Extensive evaluations on three established datasets verified its effectiveness and showed a new direction for functional clone detection. The work appeared at ICSE and ESEC/FSE.
+</div>
+<br/>
+<h2 id="software-vulnerability-localization-for-incident-investigation">Software Vulnerability Localization for Incident Investigation</h2>
+<div style="text-align: justify;">
+Cyberattacks cause substantial losses across many industries. Existing investigation tools can identify compromised entities and reconstruct the incident history, but the resulting evidence often does not tell analysts where to repair the vulnerable software. The group proposed AiVl to extend an investigation to software vulnerability localization. It uses logs from the operating system's standard audit tools and program binaries available on the host. Given a sequence of malicious audit entries identified during an investigation, AiVl identifies the functions associated with those entries and traces the corresponding call path to help analysts pinpoint the location of the vulnerability in the source code.
+</div>
+<br/>
+<center><img src="/img/research/cch2.jpg" alt="Software Vulnerability Localization for Incident Investigation" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group designed a precise and compact domain-specific program model that captures system-call flows through combined static and dynamic binary analysis. It also developed an algorithm for matching log sequences against that model. AiVl was tested in 18 real-world incident scenarios and one advanced persistent threat (APT) scenario spanning different vulnerability classes and execution models. Relative to actual vulnerability repair reports, it achieved 100% accuracy and 90% mean recall, with average runtime overhead of 7%. The results appeared in IEEE Transactions on Information Forensics and Security (TIFS).
+</div>
+<br/>
+<h2 id="robust-heterogeneous-graph-anomaly-detection-with-an-information-bottleneck">Robust Heterogeneous Graph Anomaly Detection with an Information Bottleneck</h2>
+<div style="text-align: justify;">
+Heterogeneous graph neural networks (HGNNs) have achieved strong results in graph-level anomaly detection because they capture rich semantics. Their robustness is affected by two kinds of perturbation. Direct perturbations to the original graph can have a broad impact because implicit patterns depend on graph heterogeneity. Local perturbations to intermediate representations expose additional weaknesses. For example, widely used meta-path HGNNs aggregate information at both node and semantic levels. They derive several intermediate graphs from the heterogeneous graph, so perturbations targeted at individual intermediate graphs can alter the semantics of the whole heterogeneous graph. This creates a distinct failure mode from direct perturbations of the original graph.
+</div>
+<br/>
+<center><img src="/img/research/nzb1.png" alt="Robust Heterogeneous Graph Anomaly Detection with an Information Bottleneck" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group reports the first study of robust graph-level anomaly detection tailored to heterogeneous graphs. Its information-bottleneck framework identifies informative, low-noise heterogeneous subgraphs to obtain representations that are both robust and comprehensive. A node semantic purifier uses stochastic graph attention and the Hilbert–Schmidt independence criterion to remove label-irrelevant information, improving robustness at both node and semantic levels. A complementary graph disentanglement method addresses information leakage to improve graph-level robustness. On three graph classification benchmarks, mean accuracy improved by 5.06% across three perturbation settings and by 4.33% on clean data. The work was published at AAAI.
+</div>
+<br/>
+<h1 id="lightweight-anomaly-detection-models">Lightweight Anomaly Detection Models</h1>
+<div style="text-align: justify;">
+To represent a wide range of anomalies, security models often add more layers and feature extractors, such as filters and neurons. This rapidly increases parameter counts and inference costs. Real-time detection commonly runs on local and edge devices, including surveillance cameras, local servers, and mobile devices. These devices have restricted budgets for CPU and GPU power, storage, and memory. Lightweight anomaly detectors are needed to keep inference latency within real-time alerting requirements.
+</div>
+<br/>
+<center><img src="/img/research/lh1.jpg" alt="Lightweight Anomaly Detection Models" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group modeled higher-order relationships between feature extractors with a hypergraph. Hypergraph spectral clustering identified redundant extractors, which were removed to produce a smaller detector. The group then retrained the lightweight model to recover the original accuracy. Across several classification tasks, the method reduced inference computation by more than half with no measured accuracy loss. The results appeared in IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
+</div>
+<br/>
+<h1 id="fine-grained-and-class-incremental-security-behavior-graph-abstraction">Fine-Grained and Class-Incremental Security Behavior Graph Abstraction</h1>
+<div style="text-align: justify;">
+Learning-based abstraction of security behavior graphs is widely used in internet infrastructure to group and recognize similar patterns. Practical deployments have revealed limitations in identifying fine-grained graphs from previously unseen classes and adapting models incrementally. The group proposed using large language models (LLMs) with in-context learning (ICL) to extract semantics from logs collected across several sources. It also connected out-of-distribution (OOD) detection with class-incremental graph learning.
+</div>
+<br/>
+<center><img src="/img/research/nzb2.png" alt="Fine-Grained and Class-Incremental Security Behavior Graph Abstraction" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group implemented those ideas in FG-CIBGC, which it describes as the first unified framework for fine-grained and class-incremental behavior graph classification. Its evaluation introduced a benchmark of 4,992 graphs in 32 classes collected from eight attack scenarios, along with edge intersection over union (EIoU) as a new evaluation metric. Experiments showed strong performance on fine-grained and class-incremental classification. The framework also produces fine-grained behavior graphs that support downstream tasks. The work appeared at The Web Conference (WWW).
+</div>
+<br/>
+<h1 id="one-class-graph-fraud-detection-with-hierarchical-propagation-and-adaptive-gaussian-mixtures">One-Class Graph Fraud Detection with Hierarchical Propagation and Adaptive Gaussian Mixtures</h1>
+<div style="text-align: justify;">
+The growth of internet services and e-commerce has increased the incidence of complex fraud, causing financial losses and operational challenges for marketplaces and financial services. Graph-based approaches can use the network of relationships between users and activities. Supervised GNNs normally require many labeled fraud examples, but such samples are scarce and expensive to annotate. Nodes also exhibit heterogeneous connection patterns across relationship types, making it difficult to model their interactions and distinguish fraudulent nodes from legitimate ones.
+</div>
+<br/>
+<center><img src="/img/research/lxx1.png" alt="One-Class Graph Fraud Detection with Hierarchical Propagation and Adaptive Gaussian Mixtures" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+OC-GFD uses hierarchical message propagation (HMP) to separate local relational features from global structural representations. An adaptive Gaussian mixture (AGM) models the resulting multimodal probability distribution. Expectation maximization iteratively refines the Gaussian parameters and GNN embeddings. The model achieved AUCs of 84.07% on Yelp and 93.56% on Amazon, improvements of 2.23% and 2.14% over the strongest existing method on those datasets, respectively. The results address difficulties in heterogeneous relationship modeling and distribution fitting in one-class settings. The work appeared at ICME.
+</div>
+<br/>
+<h1 id="shadow-path-guided-attack-investigation">Shadow-Path-Guided Attack Investigation</h1>
+<div style="text-align: justify;">
+Following a cyber incident, investigators must determine its root cause and impact. Provenance graphs are widely used for this purpose, but they can suffer from dependency explosion. Combining system audit and application logs can alleviate the problem without application instrumentation, model training, or taint tracking. Existing fusion techniques can depend on complex rules or reverse engineering and may need to be reconfigured for each new application, limiting their general applicability.
+</div>
+<br/>
+<center><img src="/img/research/xh1.png" alt="Shadow-Path-Guided Attack Investigation" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed ProvNavigator, a log-fusion approach to attack investigation. It analyzes correlations between logs during graph construction to merge source-specific provenance graphs into a global graph. When investigators encounter nodes with many dependencies, pairs of shadow paths help select the edges most relevant to the investigation. This supports reconstruction of the full incident chain. The approach does not require instrumentation or reverse engineering and can be reused across applications. The work appeared in Journal on Communications.
+</div>
+<br/>
+<h1 id="automated-fine-grained-labeling-of-multisource-logs">Automated Fine-Grained Labeling of Multisource Logs</h1>
+<div style="text-align: justify;">
+Accurately labeled logs are essential to research on anomaly detection and provenance-based investigation, but such datasets are scarce. Incidents generate large volumes of logs, and researchers must identify the relevant entries to train and evaluate models. Manual labeling takes time and requires substantial expertise. Existing automated approaches also have limitations. Time windows are too coarse for accurate labeling, behavior profiles may not produce realistic system audit and application logs, and methods based on detection tools and matching rules depend heavily on the quality of those tools and the available expertise.
+</div>
+<br/>
+<center><img src="/img/research/pyh2.png" alt="Automated Fine-Grained Labeling of Multisource Logs" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group developed AutoLabel, a fine-grained automated labeling system that formulates labeling across heterogeneous log sources as extracting an incident subgraph from a provenance graph. In the evaluation environment, small changes to the environment, applications, and test tooling add auxiliary markers before the experiments. The markers make it possible to correlate network traffic, application messages, and audit events precisely. The system uses these markers to locate relevant anchors and partitions the graph into units to limit dependency explosion. It then extracts the incident subgraph and labels the corresponding records individually. The results appeared at USENIX Security 2025.
+</div>
+<br/>
+<h1 id="normal-behavior-driven-provenance-graph-compression">Normal-Behavior-Driven Provenance Graph Compression</h1>
+<div style="text-align: justify;">
+Provenance graphs help analysts distinguish normal from malicious activity and reconstruct advanced persistent threats (APTs). Hosts generate large volumes of security logs daily, however, and the resulting graphs can consume considerable storage and slow later analysis. Forensics at scale therefore depends on reducing graph size while preserving evidence relevant to an incident.
+</div>
+<br/>
+<center><img src="/img/research/lxx2.png" alt="Normal-Behavior-Driven Provenance Graph Compression" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed TeRed, a provenance graph compression method guided by normal behavior. It learns routine system behavior from unit tests and uses those patterns to optimize graph structure. On five datasets, TeRed reduced graph size while preserving all attack-relevant information in the experiments. Downstream attack detection and tracing retained their performance, an advantage over other compression methods in the comparison. The work appeared in IEEE Transactions on Information Forensics and Security (TIFS).
+</div>
+<br/>
+<h1 id="training-free-web-anomaly-detection-through-within-api-comparison">Training-Free Web Anomaly Detection Through Within-API Comparison</h1>
+<div style="text-align: justify;">
+Web application anomaly detectors identify activity that deviates from normal behavior. Rule-based detectors often struggle with new incidents. Learning-based systems detect some unknown patterns but commonly need frequent and expensive retraining when applications change, and can generate many false positives. Recent self-comparison techniques avoid retraining by comparing microservice replicas. Their comparison granularity and lack of adaptive baselines make them less suitable for monolithic applications with many distinct functions. They can also be vulnerable to coordinated poisoning.
+</div>
+<br/>
+<center><img src="/img/research/pyh3.png" alt="Training-Free Web Anomaly Detection Through Within-API Comparison" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed APIEcho, a web application intrusion detector that does not require large-scale pretraining. The central observation is that legitimate requests to the same API endpoint tend to produce similar low-level behavior, even within a complex monolith. APIEcho therefore compares requests within the same API rather than comparing service replicas. Its dynamic API classifier groups requests, fine-grained behavior features expose subtle deviations, and adaptive per-API similarity thresholds improve accuracy. A poisoning-resistant sliding window updates the reference set. The results appeared at the 2026 IEEE Symposium on Security and Privacy.
+</div>
+<br/>
+<h1 id="detecting-and-characterizing-advanced-persistent-threats-in-open-environments">Detecting and Characterizing Advanced Persistent Threats in Open Environments</h1>
+<div style="text-align: justify;">
+Intrusion detection systems (IDSs) are an important component of defense against advanced persistent threats (APTs). An APT can combine diverse tactics to reach a particular objective. A detector therefore needs to handle large numbers of attack variants that were never seen during training. Conventional IDSs often assume that training and deployment data come from the same distribution, which limits their ability to detect unfamiliar activity.
+</div>
+<br/>
+<center><img src="/img/research/xh1.png" alt="Detecting and Characterizing Advanced Persistent Threats in Open Environments" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed OpenSentinel, a system based on deep open-set recognition. It detects previously unseen attacks and locates the detected activity at a specific stage of an APT. Tailored log modeling and a neural network produce interpretable reports that support analysis and provenance tracing by security specialists. The results appeared at the IEEE International Conference on Parallel and Distributed Systems (ICPADS).
+</div>
+<br/>
+<h1 id="request-level-provenance-analysis-for-serverless-computing">Request-Level Provenance Analysis for Serverless Computing</h1>
+<div style="text-align: justify;">
+Serverless architectures are attractive for their cost efficiency and ease of management. They can also expand an application's attack surface and increase exposure to security incidents. This makes comprehensive incident investigation and analysis important. Existing approaches face dependency explosion, incomplete records, and limited visibility into user-level activity. These gaps make it difficult to reconstruct the behavior of interactions across a serverless application.
+</div>
+<br/>
+<center><img src="/img/research/xh2.png" alt="Request-Level Provenance Analysis for Serverless Computing" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Erinyes, which constructs provenance graphs for request-level incident investigation in serverless environments. Its request partitioner attributes function operations to incoming requests. A collection module gathers the corresponding system audit and network logs, and a graph builder parses and integrates those logs into a complete provenance graph. Together, the components improve visibility into serverless applications. The work appeared in IEEE Transactions on Dependable and Secure Computing (TDSC).
+</div>
+<br/>
+<h1 id="resource-consumption-attacks-on-large-reasoning-model-servers">Resource-Consumption Attacks on Large Reasoning Model Servers</h1>
+<div style="text-align: justify;">
+Large reasoning models (LRMs) perform well on complex tasks but can require substantial computation during inference. That cost creates a risk of resource abuse. In the group's comparison, existing resource-consumption attacks were often ignored by more capable models or substantially reduced answer accuracy. Conventional adversarial attacks have typically focused on changing the model's answer, whereas resource abuse targets the inference process itself. This creates cost and availability risks for applications that offer free or per-request API access.
+</div>
+<br/>
+<center><img src="/img/research/xzw2.png" alt="Resource-consumption risks in large reasoning model servers" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+ExtendAttack studies a class of requests that preserve the meaning of an ordinary task while adding a computationally expensive decoding subtask. The researchers compared these requests with the original queries on response length, latency, and correctness. The changes increased response length and latency, while answer accuracy stayed close to the original queries. On HumanEval, o3 produced responses more than 2.7 times as long. The study illustrates a risk for inference services: a request can still produce a correct answer while consuming considerably more resources.
+</div>
+<br/>
+<h1 id="graph-level-anomaly-detection-under-domain-generalization-and-subgroup-shift">Graph-Level Anomaly Detection under Domain Generalization and Subgroup Shift</h1>
+<div style="text-align: justify;">
+Graph-level anomaly detection (GLAD) identifies rare or anomalous graphs within a collection and has applications such as defect detection and fraud identification. Most existing methods assume that training and deployment data follow the same distribution. Their limited ability to generalize to out-of-distribution (OOD) data restricts their use in real settings.
+</div>
+<br/>
+<center><img src="/img/research/lxx3.png" alt="Graph-Level Anomaly Detection under Domain Generalization and Subgroup Shift" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group was the first to formulate the OOD generalization problem for GLAD and proposed FGS-GLAD, a fine-grained subgroup graph-level anomaly detection framework. It addresses two common forms of distribution shift, domain generalization and changes in subgroup composition. A graph information bottleneck extracts features relevant to anomaly detection, and a fine-grained subgroup inference module uses supervised contrastive learning to improve prediction of subgroup characteristics. The results appeared at AAAI.
+</div>
+<br/>
+<h1 id="interpretable-and-robust-behavior-abstraction-with-environment-disentangled-heterogeneous-graphs">Interpretable and Robust Behavior Abstraction with Environment-Disentangled Heterogeneous Graphs</h1>
+<div style="text-align: justify;">
+Behavior abstraction (BA) turns system audit logs into behavior graphs and identifies similar graphs, reducing both the semantic gap and the amount of manual work involved in incident analysis. Existing methods struggle to combine interpretability and generalization. Hand-designed methods can fail to generalize, while learning-based methods often provide limited explanations. Existing approaches can also be sensitive to noise and adversarial perturbations and may not adapt well across different incident patterns.
+</div>
+<br/>
+<center><img src="/img/research/nzb3.png" alt="Interpretable and Robust Behavior Abstraction with Environment-Disentangled Heterogeneous Graphs" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group conducted what it describes as the first study to address explainability and robustness together in behavior abstraction and proposed the Environment-Disentangled Heterogeneous Graph Neural Network (EDHGNN), based on the information bottleneck principle. Four components work together. Heterogeneous subgraph disentanglement (HSD) uses stochastic attention to separate label-relevant subgraphs from environmental subgraphs. Adaptive graph-level attention (AGLA) learns node weights to extract a minimal sufficient representation. A label-guided graph reconstructor (LGGR) uses labels and environmental subgraphs to reconstruct the input graph, preserving as much environmental information as possible. A relevance discriminator (RD) uses adversarial training to improve the separation between the two kinds of subgraphs. The group also introduced HBGE, which it describes as the first heterogeneous behavior-graph dataset with ground-truth explanations for 4,160 graphs across four real incident scenarios. EDHGNN improved interpretability by 3.05% on average and by up to 5.48%. It had the smallest accuracy losses under both targeted and untargeted perturbations and maintained strong performance on clean data. These results support more reliable root-cause analysis.
+</div>
+<br/>
+<h1 id="graph-level-anomaly-detection-under-domain-generalization-and-subgroup-shift-1">Graph-Level Anomaly Detection under Domain Generalization and Subgroup Shift</h1>
+<div style="text-align: justify;">
+Graph-level anomaly detection (GLAD) has applications in financial networks and other domains, but many existing methods use unsupervised learning and perform worse than supervised ones. Labeling large collections of graphs is expensive. In few-shot unsupervised domain adaptation (FUDA), the source domain has only a few labeled samples and the target domain has none. The combination of label scarcity and domain shift makes existing techniques difficult to apply to graph-level tasks.
+</div>
+<br/>
+<center><img src="/img/research/nzb4.png" alt="Few-Shot Unsupervised Domain Adaptation for Graph-Level Anomaly Detection" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Disentangled Generative Prototype Alignment (DGPA), the first extension of graph-level anomaly detection to the FUDA setting in its study. DGPA transfers detection knowledge from a sparsely labeled source domain to an unlabeled target domain. The disentangled sample generation (DSG) module uses an information bottleneck to separate label-relevant and label-irrelevant information and generate samples that are both diverse and discriminative. The graph-based prototype self-supervision (GPS) module encodes semantic structure through prototype learning. Bidirectional instance–prototype matching and mutual information maximization align source and target domains without target labels. Across four benchmarks and multiple transfer and few-shot settings, DGPA achieved higher AUROC scores than existing graph anomaly detection, few-shot learning, and cross-domain graph classification baselines, with an average improvement of 5.72%. Ablation studies and visualizations confirmed the contributions of both modules.
+</div>
+<br/>
+<h1 id="adaptive-sampling-temperature-for-llm-reinforcement-learning">Adaptive Sampling Temperature for LLM Reinforcement Learning</h1>
+<div style="text-align: justify;">
+Large language models (LLMs) are increasingly used for security tasks such as vulnerability analysis, reasoning about incident paths, understanding malicious code, and generating security policies. These tasks can require complex reasoning over large search spaces with sparse feedback, making it difficult to balance exploration and exploitation in reinforcement learning. Sampling temperature directly affects how diverse and stable model outputs are. A higher temperature broadens exploration but can add noise. A lower temperature makes outputs more predictable but can lead to local optima. Fixed or heuristically chosen temperatures cannot readily adapt as task difficulty and policy needs change during training.
+</div>
+<br/>
+<center><img src="/img/research/dhr1.png" alt="Adaptive Sampling Temperature for LLM Reinforcement Learning" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+Temperature Adaptive Meta Policy Optimization (TAMPO) treats sampling temperature as a learnable meta-policy. In the inner loop, the model samples trajectories at the temperature chosen by the meta-policy and updates its LLM policy with Group Relative Policy Optimization (GRPO). In the outer loop, the meta-policy uses trajectory advantages to update its preferences over temperatures, increasing the likelihood of temperatures associated with high-value trajectories. The framework adapts sampling temperature online without generating additional samples. The work appeared at ICLR.
+</div>
+<br/>
+<h1 id="robust-endpoint-threat-detection-for-practical-deployment">Robust Endpoint Threat Detection for Practical Deployment</h1>
+<div style="text-align: justify;">
+Endpoints provide access to enterprise data and are exposed to advanced persistent threats. Rule-based intrusion detection systems widely used in industry can reach zero missed detections but may generate enough alerts to cause alert fatigue. Learning-based detectors can offer a better balance between detection and precision, yet noisy training data and manipulation of inference inputs have discouraged industrial adoption. These practical concerns create a gap between benchmark performance and the trust required to deploy a system.
+</div>
+<br/>
+<center><img src="/img/research/xzw3.png" alt="Robust Endpoint Threat Detection for Practical Deployment" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group investigated barriers to deployment from an industry perspective and built a robustness testbed to assess whether existing techniques met operational needs. It proposed Cerberus, a three-stage endpoint threat detection system for practical deployment. Cerberus applies policy-guided denoising, identifies threats using provenance graphs, then uses log sequences to filter false positives. It was substantially more robust than the compared approaches in the testbed. The work appeared at FSE.
+</div>
+<br/>
+<h1 id="semantically-guided-multi-bit-text-watermarking-for-llms">Semantically Guided Multi-Bit Text Watermarking for LLMs</h1>
+<div style="text-align: justify;">
+The widespread use of large language models makes it important to trace the origin of generated text and limit the spread of misinformation. A zero-bit watermark indicates whether a watermark is present. Multi-bit watermarks convey additional information and support finer-grained provenance. Many multi-bit schemes use hash-based assignment to embed bits in a partitioned token vocabulary. Small edits that preserve the meaning of the text can nevertheless change the token-to-segment correspondence, causing watermark extraction to fail. For example, a change between synonymous tokens such as “happy” and “glad” can disrupt synchronization. The group studied this weakness to make extraction more robust to semantic-preserving changes.
+</div>
+<br/>
+<center><img src="/img/research/xzw4.png" alt="Semantically Guided Multi-Bit Text Watermarking for LLMs" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed SemAnchor, a multi-bit text watermarking framework that assigns segments based on token semantics. It uses a two-stage semantic balancing strategy. Semantic atomization maps tokens into clusters in the model's embedding space so that semantically similar tokens share a cluster identifier. Frequency-aware packing uses a greedy bin-packing procedure to balance the token frequencies of clusters, accounting for their Zipfian distribution. This gives each watermark segment a similar probability of activation. Experiments on baseline models reported extraction accuracy above 97% and greater robustness than existing methods under meaning-preserving edits. The work appeared at IEEE S&amp;P.
+</div>
+<br/>
+<h1 id="automated-runtime-containment-for-web-application-vulnerabilities">Automated Runtime Containment for Web Application Vulnerabilities</h1>
+<div style="text-align: justify;">
+Web applications face persistent threats from serious vulnerabilities, including remote code execution, command injection, and server-side request forgery. An intrusion detector can flag malicious requests while a patch is still being prepared. During that response gap, the underlying application remains exposed. Crash-based or static localization methods struggle with logic flaws that do not produce a crash and with the complexity of dynamically interpreted languages. Automatic code changes can disrupt business logic, while global runtime policies without request-level context can produce many false positives. Binary protection methods likewise do not transfer directly to web applications that lack low-level debugging information.
+</div>
+<br/>
+<center><img src="/img/research/pyh4.png" alt="Automated Runtime Containment for Web Application Vulnerabilities" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Kintsugi, an automated runtime containment system for web application vulnerabilities. It targets deviations in operating-system calls. First, differential analysis of system calls from malicious and normal requests narrows the search from thousands of functions to a small set associated with the vulnerability. A large language model then identifies the boundaries of the relevant code region and the points at which the policy should activate. This avoids relying on the model to generate security rules directly. The policy itself is derived deterministically from normal execution traces as a least-privilege system-call allowlist. The kernel enforces it through eBPF and cgroups only while a request executes the protected region. This blocks malicious system activity while preserving application behavior. Across 27 real CVEs, the system contained multiple exploits and variants with an average response time of 7.6 minutes. The mean latency overhead for the targeted API was 9.2%, and the throughput impact on concurrent legitimate traffic was as low as 2.21%. The results appeared at USENIX Security 2026.
+</div>
+<br/>
+<h1 id="goroutine-level-detection-and-mitigation-of-algorithmic-complexity-attacks">Goroutine-Level Detection and Mitigation of Algorithmic Complexity Attacks</h1>
+<div style="text-align: justify;">
+Go microservices use an M:N model to schedule many goroutines over operating-system threads. This supports high concurrency but complicates mitigation of algorithmic complexity denial of service (AC-DoS). A single CPU-intensive request can block other work because the request and thread are not in a one-to-one relationship. Terminating the thread can interrupt many legitimate goroutines that share it. Application timeouts also cannot reliably distinguish an ordinary request waiting for I/O from one consuming excessive CPU. Static approaches can miss execution paths involving cgo, reflection, and third-party libraries.
+</div>
+<br/>
+<center><img src="/img/research/pyh5.png" alt="Goroutine-Level Detection and Mitigation of Algorithmic Complexity Attacks" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Culexus, which it describes as the first goroutine-level AC-DoS detection and mitigation framework for Go microservices. It covers the path from request-level resource attribution to selective isolation. It first propagates unique request identifiers through Go contexts and uses low-frequency kernel sampling to attribute CPU use to individual requests. It then learns endpoint-specific CPU budgets from normal traffic and flags requests that exceed those budgets during operation. Mitigation uses the Go runtime's asynchronous preemption to stop preemptible goroutines. When preemption is unavailable, such as during certain cgo calls, Culexus contains the offending thread and uses the runtime's P handoff mechanism to allow legitimate goroutines to continue on other threads. In 16 scenarios covering 12 real CVEs, it achieved 100% detection accuracy on the benchmark and stopped preemptible workloads in milliseconds. The throughput impact on legitimate traffic was at most 7% in the non-preemptible scenarios, and overall overhead remained below 8%. The results appeared in IEEE Transactions on Services Computing (TSC).
+</div>
+<br/>
+<h1 id="goal-directed-automated-reconstruction-of-stateful-web-attack-chains">Goal-Directed Automated Reconstruction of Stateful Web Attack Chains</h1>
+<div style="text-align: justify;">
+Enterprise web applications have become increasingly stateful, with business logic distributed across many APIs. In a multistage incident, earlier requests can alter persistent state in a database or file system, and the effect may become visible only when the final suspicious request arrives. Security information and event management (SIEM) or intrusion detection systems may flag only that final request. The earlier requests can appear routine and disappear into large volumes of traffic logs. Without the complete earlier sequence, investigators may be unable to recreate the event in a controlled environment, complicating root-cause analysis, patch verification, and threat tracing. Coverage-guided gray-box fuzzers lack context about the vulnerability involved. Directed fuzzing focuses on reachability within a single request, which cannot account for state accumulated across several requests. RESTful API sequence approaches often rely on manually annotated specifications or assume that service APIs consistently follow REST conventions. Those assumptions limit their applicability to real deployments, and their parameter models may lack information about application state.
+</div>
+<br/>
+<center><img src="/img/research/pyh6.png" alt="Goal-Directed Reconstruction of Stateful Web Incidents" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Ariadne to help investigators reconstruct stateful web incident chains from the final anomalous request. It formulates the problem as a guided search over application states. The framework combines three kinds of evidence. A state comparison measures how observed backend data differs from the state associated with the final request. An API dependency model captures relationships observed between requests and helps investigators reason about earlier activity. Evidence retained in databases or the file system helps interpret parameter values that may otherwise be missing from the logs. The evaluation covered 13 reported CVE and CNVD vulnerabilities in 11 widely used open-source applications. The study reported successful reconstruction in all cases, including sequences of up to eight stages, within 20 minutes per case. In five cases the reconstructed chains were shorter than the published references. The strongest baseline did not reconstruct chains of three or more stages under the reported conditions, even when given additional information about the test payload. The work appeared in IEEE Transactions on Dependable and Secure Computing (TDSC).
+</div>
+<br/>
+<h1 id="dynamic-graph-anomaly-detection-with-unified-spatiotemporal-representations-and-calibrated-dual-diffusion">Dynamic Graph Anomaly Detection with Unified Spatiotemporal Representations and Calibrated Dual Diffusion</h1>
+<div style="text-align: justify;">
+Traditional anomaly detectors often analyze spatial and temporal features separately when processing rapidly changing graphs. This loses information about their interaction and makes it harder to model subtle anomalies. In security monitoring, changes in graph structure or irregular timing can indicate complex events, but either feature alone may be inconclusive. GNNs capture spatial relationships but can struggle with changes to the graph over time. Time-series models capture temporal patterns but may miss signals embedded in complex graph structure. Separating these features can increase false positives or miss important anomalies, delaying investigation and response to attacks, fraud, or system failures.
+</div>
+<br/>
+<center><img src="/img/research/lxx4.png" alt="Dynamic Graph Anomaly Detection with Unified Spatiotemporal Representations and Calibrated Dual Diffusion" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed ST-DiffDyG (Spatio-Temporal Unified Representation and Calibrated Dual Diffusion), a framework for anomaly detection in dynamic graphs. Its spatiotemporal unified graph representation (STUGR) encodes graph snapshots and their historical evolution in one representation space, capturing relationships among nodes, edges, and their attributes across space and time. Its calibrated dual-diffusion anomaly scoring (CDAS) models normal and anomalous data distributions and corrects noise in pseudo-labels. It learns normal patterns by simulating information diffusion, then uses calibration to distinguish genuine anomalies from apparent anomalies caused by noise. Experiments on several real-world datasets found better detection than the compared approaches, especially for subtle and complex anomalies. The framework supports security analysis, fraud detection, and system monitoring. The results appeared at ACM Multimedia (MM 2026).
+</div>
+<br/>
+<h1 id="an-llm-plugin-framework-for-host-intrusion-detection-with-provenance-graphs">An LLM Plugin Framework for Host Intrusion Detection with Provenance Graphs</h1>
+<div style="text-align: justify;">
+Data provenance graphs (DPGs) record causal relationships among processes, files, network connections, and other system entities. They offer detailed behavioral evidence for detecting advanced persistent threats and zero-day attacks. Provenance-based host intrusion detection systems (PIDSs) typically analyze these graphs with GNNs. However, the chronology, contextual dependencies, and long-range causal propagation in a provenance graph do not always fit a conventional GNN's aggregation mechanism. Directly applying a GNN can therefore lose important incident semantics. Existing improvements often rely on handcrafted graph rules or training constraints that are difficult to transfer across graph structures, detectors, and unfamiliar incidents.
+</div>
+<br/>
+<center><img src="/img/research/xzw5.png" alt="An LLM Plugin Framework for Host Intrusion Detection with Provenance Graphs" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed ProvPlug, a unified LLM-driven plugin framework that adapts provenance graphs for GNNs. It constructs and cleans provenance graphs from audit logs, then uses depth-first walks, neighborhood graphs, and chronological ordering to convert causal activity into natural-language corpora. Provenance prompts incorporate temporal, contextual, and propagation information to guide the language model. Two plugins can be used independently or together. The first enriches the graph with inferred causal relationships so it better fits the GNN's information propagation. The second uses LLM-generated semantic scores to guide training and improve the representation space. Repeated sampling stabilizes the language model's output. In 34 experiments with eight PIDSs and eight public datasets, the plugins improved detection performance by 11.3% and 9.4% on average, respectively. Against the strongest rule-based baseline, the mean improvements were 5.4% and 4.9%. The work appeared in IEEE Transactions on Dependable and Secure Computing (TDSC).
+</div>
+<br/>
+<h1 id="precise-intrusion-recovery-for-web-applications">Precise Intrusion Recovery for Web Applications</h1>
+<div style="text-align: justify;">
+Recovering a modern web application from an intrusion poses a tradeoff. A coarse snapshot rollback can erase legitimate users' data, while selectively undoing an incident's effects requires accurate attribution of file and database changes to individual requests under high concurrency. Metadata-propagation taint analysis often requires invasive instrumentation of interpreters or middleware and may miss unexpected execution paths. Black-box matching loses accuracy when system-call and database logs are interleaved, and file monitoring is often limited to predefined directories.
+</div>
+<br/>
+<center><img src="/img/research/pyh7.png" alt="Precise Intrusion Recovery for Web Applications" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Ancora, a precise recovery system that does not require invasive application instrumentation. It first uses framework-level log markers with unique request IDs to partition interleaved system-call records by HTTP request across process, thread, and asynchronous coroutine models. It then builds a provenance graph from system calls to identify file writes attributable to malicious requests and their child processes, including indirect writes along unexpected execution paths. For example, investigators can recover from unauthorized file writes that would be missed by monitoring only predefined directories. Recovery combines baseline restoration for system and application directories, incremental backups for data directories, and selective replay of legitimate writes. For databases, Ancora uses network connection tuples and timing windows as spatiotemporal anchors. It maps each request to the associated database worker thread, uses database logs to attribute the relevant operations, and restores a clean snapshot from before the incident. Selective replay of legitimate transactions preserves concurrent users’ data while removing unauthorized changes. In tests with 10 web applications, 20 real CVE scenarios, and up to 150 concurrent connections, mean database and file-system recovery accuracies were 99.94% and 100.00%. Worst-case latency increased by no more than 19.8%, query throughput fell by no more than 17.8%, and recovery processed 110.7 database operations and 27.2 affected files per second. The work appeared in IEEE Transactions on Dependable and Secure Computing (TDSC).
+</div>
+<br/>
+<h1 id="hybrid-ensemble-provenance-detection-for-long-term-operations">Hybrid Ensemble Provenance Detection for Long-Term Operations</h1>
+<div style="text-align: justify;">
+Advanced persistent threats can involve infrequent, stealthy activity over a long period, including activity that exploits previously unknown vulnerabilities. Provenance detectors use causal relationships among processes, files, and network connections to identify these threats. Most existing detectors have been evaluated on curated, static training data. In long-running deployments, audit records accumulate, normal behavior evolves, and training data can lag behind new activity. Label noise and adversarial manipulation can further degrade the data. Models may then overfit recent behavior or forget useful historical patterns, limiting their effectiveness in practice.
+</div>
+<br/>
+<center><img src="/img/research/xzw6.png" alt="Hybrid Ensemble Provenance Detection for Long-Term Operations" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Tumbler, a hybrid ensemble provenance detector for long-term operation. It builds provenance graphs from incoming audit records and uses a residual encoder to combine semantic, temporal, and structural features into node representations. Boosting-inspired incremental training coordinates three experts. The Boosting Expert focuses on the newest batch, the Adaptive Expert maintains continuity across adjacent batches, and the Experienced Expert retains representative historical information in a bounded diversity database. Voting combines the detectors' judgments, limiting time and space costs while reducing overfitting, catastrophic forgetting, and variability in any one detector. Experiments on 16 public datasets against eight existing PIDSs showed more stable, effective, and lightweight detection at different granularities and under long-term operating conditions. In representative mimicry tests, its F1 score fell by no more than 1.5%. The work appeared in IEEE Transactions on Dependable and Secure Computing (TDSC).
+</div>
+<br/>
+<h1 id="unified-spatiotemporal-anomaly-detection-for-high-concurrency-serverless-edge-computing">Unified Spatiotemporal Anomaly Detection for High-Concurrency Serverless Edge Computing</h1>
+<div style="text-align: justify;">
+Serverless edge computing combines the cost and flexibility benefits of serverless architecture with the low latency of edge computing. Its distributed, highly concurrent execution model also expands the attack surface. Logs from multiple requests can become interleaved, temporal features can be hard to extract, and existing methods may lack the resolution to identify malicious behavior both within a function and across function call chains. Resource limitations on edge devices make it harder to support both forms of detection in a unified system.
+</div>
+<br/>
+<center><img src="/img/research/xh3.png" alt="Unified Spatiotemporal Anomaly Detection for High-Concurrency Serverless Edge Computing" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed USTAD++, a unified spatiotemporal anomaly detector based on graph attention for serverless edge computing. It uses three components. First, eBPF-based log partitioning collects audit records and network traffic at low cost and partitions the logs by request. A two-level automaton at the edge then screens the data and forwards potentially anomalous records to the cloud. The cloud component builds an enhanced provenance graph, extracts spatial and temporal features in parallel with a pairwise graph attention network (PGAT), fuses the features through bidirectional cross-attention, and makes a final decision with the Local Outlier Factor. Across 13 real serverless edge incident scenarios, USTAD++ achieved a mean F1 score of 93.93%, outperforming the compared detection methods. The work appeared in IEEE Transactions on Mobile Computing (TMC).
+</div>
+<br/>
+<h1 id="adaptive-workflow-integrity-assurance-for-serverless-computing">Adaptive Workflow Integrity Assurance for Serverless Computing</h1>
+<div style="text-align: justify;">
+Serverless computing centers on functions and shifts resource provisioning, capacity planning, and infrastructure operations to the cloud provider. Its on-demand scaling and fine-grained billing make it attractive for web backends, data processing, and machine-learning inference. Function instances are short-lived, a single request can invoke several functions, and their calling relationships can evolve as the application changes. Defenses scoped to a process or a long-running instance cannot easily validate the entire workflow. Offline automata can mistake legitimate new paths for tampering because both are absent from training data. Monitoring only inter-function network requests can miss anomalous behavior within a function when the call order itself has not changed.
+</div>
+<br/>
+<center><img src="/img/research/xh4.png" alt="Adaptive Workflow Integrity Assurance for Serverless Computing" style="width: 80%;"></center>
+<br/>
+<div style="text-align: justify;">
+The group proposed Amber, an adaptive workflow integrity mechanism for serverless computing. A two-level nondeterministic finite automaton models the full execution of a request. The call-chain level uses function call sequences to capture the topology, and the function level models system-call sequences within each function. Verified observations update the model incrementally as the application evolves. Amber also tests suspicious requests in two stages, first by substituting parameter values and then by making small numerical adjustments. It uses regression and convergence coefficients derived from edit distance to assess how stable the resulting behavior remains. In its evaluation, legitimate new behavior remained stable more often than malicious behavior, improving the distinction between the two. Across five types of serverless applications and 15 attack scenarios, Amber reported 100% recall. Adaptive confirmation raised average precision from 77.12% to 97.65%, 17.65 percentage points above the strongest baseline. The work was accepted by SCIENTIA SINICA Informationis.
+</div>
+<br/>
+<h1 id="diagnosing-how-llm-agents-reconstruct-attack-chains-from-evidence">Diagnosing How LLM Agents Reconstruct Attack Chains from Evidence</h1>
+<div style="text-align: justify;">
+To reconstruct a security incident, an agent must find relevant records across log sources, decide which records describe the same action, and put the actions in order. An agent can find all the supporting records yet reverse two steps. A single score for the final reconstruction makes it difficult to tell where the first error occurred.
+</div>
+<br/>
+<center><img src="/img/research/diagchain.png" alt="DiagChain benchmark, attack chain reconstruction workflow, and stages of evaluation" style="width: 80%;"/></center>
+<br/>
+<div style="text-align: justify;">
+The group developed DiagChain to identify where reconstruction breaks down. Its MAIN-69 dataset contains 69 scenarios that vary in operating environment, evidence noise, and chain length. Using evidence-centric retrieval-augmented generation (ECRAG), an agent revises the chain as it retrieves records and cites evidence for each step. Five metrics assess evidence discovery, grouping, ordering, grounding, and attribution. Tests with six language models showed that smaller models often omitted evidence they had already found, while larger models struggled most with ordering. Even the best configuration passed every diagnostic check for just 39.6% of the 849 reference steps. The paper was accepted at AAAI 2027. <a href="https://arxiv.org/abs/2608.03591">Paper</a>
+</div>
+<br/>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		<footer class="footer">
+	<div class="container footer__container flex">
+		
+		<div class="footer__copyright">
+			&copy; 2026 Cybersecurity Situational Awareness Group, Tsinghua University
+			
+		</div>
+	</div>
+</footer>
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>
